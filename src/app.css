@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@layer components {
+  .btn {
+    border: 1px solid var(--color-gray-40);
+    background-color: var(--color-white);
+    padding-inline: --spacing(5);
+    padding-block: --spacing(2);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-black);
+    box-shadow: var(--shadow-md);
+    &:hover {
+        background-color: var(--color-blue-100);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
